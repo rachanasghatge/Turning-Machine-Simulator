@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Turing Machine Generator</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <p class="eyebrow">THEORY OF COMPUTATION • MINI PROJECT</p>
+  <div class="brand-row">
+    <span class="brand-mark" aria-hidden="true">⌘</span>
+    <h1>Turing Machine Generator</h1>
+    <span class="brand-mark" aria-hidden="true">λ</span>
+  </div>
+  <p>Define your own two-symbol language and generate its Turing machine representations.</p>
+</header>
+<main>
+  <section class="card">
+    <h2><span class="section-icon">✦</span> Enter your language</h2>
+    <input id="language" type="text" placeholder="Example: L = { 0^n 1^n | n >= 1 }">
+    <button id="generate">Generate Results <span aria-hidden="true">→</span></button>
+    <p class="tip">Supported format: <code>L = { xⁿ yⁿ | n ≥ 1 }</code>. You can choose your own two distinct symbols, for example <code>0^n1^n</code>, <code>p^nq^n</code> or <code>a^nb^n</code>.</p>
+    <div id="message" role="status"></div>
+  </section>
+  <section id="results">
+    <section class="card"><h2><span class="section-icon">◉</span> 1. Transition Diagram</h2><div id="diagram" class="scroll placeholder">Transition diagram will appear here after you enter a language.</div></section>
+    <section class="card"><h2><span class="section-icon">ƒ</span> 2. Transition Functions</h2><div id="functions" class="scroll placeholder">Transition functions will appear here.</div></section>
+    <section class="card"><h2><span class="section-icon">▦</span> 3. Transition Table</h2><p class="tip">Rows represent states; columns represent tape symbols. Each entry is (next state, write symbol, direction). A dash means no transition; ★ marks the accepting state.</p><div id="table" class="scroll placeholder">Transition table will appear here.</div></section>
+    <section class="card"><h2><span class="section-icon">⟲</span> 4. Instantaneous Description (ID)</h2>
+      <p id="sampleInfo" class="tip">The automatically selected sample input will be shown here.</p>
+      <div id="ids" class="scroll placeholder">Initial, intermediate and final IDs will appear here.</div>
+      <p id="result" class="result placeholder">Accepted / Rejected result will appear here.</p>
+    </section>
+  </section>
+</main>
+<footer>Runs locally in your browser • Custom symbols • No installation required</footer>
+<script src="script.js"></script>
+</body>
+</html>
