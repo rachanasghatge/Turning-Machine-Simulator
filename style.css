@@ -1,0 +1,35 @@
+*{box-sizing:border-box}
+:root{--bg:#090710;--panel:#151020;--panel2:#1d1530;--line:#392653;--purple:#a855f7;--bright:#c084fc;--text:#f5efff;--muted:#b7a9c9;--pink:#e879f9}
+body{margin:0;background:radial-gradient(ellipse at top,#211333 0%,var(--bg) 55%);color:var(--text);font-family:Inter,Segoe UI,Arial,sans-serif;line-height:1.55;min-height:100vh}
+header{padding:38px 18px 34px;text-align:center;color:var(--text);background:linear-gradient(120deg,#090710,#211033 55%,#35124b);border-bottom:1px solid #5b2a83;box-shadow:0 12px 45px #0008}
+header h1{font-size:clamp(27px,5vw,42px);margin:5px 10px;letter-spacing:.3px}
+header p{margin:5px auto;max-width:760px;color:#d8c7ea}
+.eyebrow{font-size:12px;letter-spacing:2.5px;font-weight:800;color:#d8a8ff}
+.brand-row{display:flex;align-items:center;justify-content:center;gap:14px}
+.brand-mark{display:grid;place-items:center;width:38px;height:38px;border:1px solid #a855f7;border-radius:12px;color:#e9c5ff;background:#311747;font-size:23px;font-weight:bold;box-shadow:0 0 20px #a855f755}
+main{max-width:1000px;margin:28px auto;padding:0 15px}
+.card{background:linear-gradient(145deg,#191225,#120e1b);border:1px solid var(--line);border-radius:16px;padding:22px;margin:18px 0;box-shadow:0 8px 26px #0005}
+h2{margin:0 0 15px;font-size:21px;color:#f4eaff}
+.section-icon{display:inline-grid;place-items:center;width:27px;height:27px;margin-right:7px;border-radius:8px;background:#39204f;color:#d8a8ff;font-size:17px}
+input{width:100%;padding:14px 15px;border:1px solid #68428a;border-radius:9px;background:#0d0a14;color:#fff;font-size:16px;outline:none}
+input:focus{border-color:var(--bright);box-shadow:0 0 0 3px #a855f733}
+input::placeholder{color:#837493}
+button{margin-top:14px;padding:12px 20px;border:1px solid #c084fc;border-radius:9px;background:linear-gradient(100deg,#7e22ce,#a855f7);color:white;font-weight:800;font-size:15px;cursor:pointer;box-shadow:0 5px 18px #9333ea44}
+button:hover{filter:brightness(1.12);transform:translateY(-1px)}
+.tip{font-size:13px;color:var(--muted)}
+.tip code{background:#30203f;color:#e9c5ff;padding:3px 6px;border-radius:5px}
+#message{margin-top:12px;color:#f0abfc;font-weight:700}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;min-width:520px}
+th,td{border:1px solid #49345e;padding:10px;text-align:center;white-space:nowrap}
+th{background:#38204f;color:#f0d9ff}
+td{background:#171020;color:#e8dff2}
+.formula{font-family:Consolas,monospace;padding:9px;border-bottom:1px solid #392653;color:#e8d7fa}
+.id{font-family:Consolas,monospace;padding:8px 10px;border-bottom:1px solid #392653;white-space:pre;color:#f1e5ff}
+.id:nth-child(odd){background:#21152e}
+.result{font-weight:bold;color:#e9d5ff;background:#2b1740;padding:12px;border:1px solid #63358b;border-radius:8px}
+svg{min-width:650px;max-width:100%;height:auto;display:block;margin:auto}
+svg text{fill:#f4eaff}
+footer{text-align:center;color:#9d8bac;padding:25px;font-size:13px}
+.placeholder{min-height:58px;padding:16px;border:1px dashed #5b4670;border-radius:8px;color:#a99ab9;background:#100c18;font-size:14px}
+@media(max-width:600px){.card{padding:16px}.brand-row{gap:7px}.brand-mark{width:31px;height:31px}}
